@@ -1,0 +1,19 @@
+CÓMO PUBLICAR TU SITIO Y MEDIRLO (sin comprar dominio)
+
+A. Google Analytics
+1. Entra en https://analytics.google.com > Administrar > Crear propiedad.
+2. Crea un flujo de datos "Web" y copia el ID de medición (empieza por G-).
+3. Abre contenido.js y pégalo en: analytics: "G-XXXXXXXXXX",
+
+B. Netlify (gratis)
+1. Descomprime esta carpeta.
+2. Entra en https://app.netlify.com/drop y arrastra la carpeta completa.
+3. Crea tu cuenta gratuita para conservar el sitio y cambia el nombre de la
+   dirección en la configuración (ej. mariacabrera.netlify.app, si está libre).
+
+C. Comprobar
+Abre tu enlace desde el celular, toca WhatsApp y revisa en Analytics >
+Informes > Tiempo real que aparezcas tú y el evento clic_whatsapp.
+
+Eventos que se miden: clic_whatsapp, clic_correo, clic_linkedin, clic_cv,
+clic_servicio y formulario_completado.
